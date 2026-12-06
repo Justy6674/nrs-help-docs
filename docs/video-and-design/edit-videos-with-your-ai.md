@@ -15,8 +15,11 @@ Listening, text styles and making a draft reel from your own website are availab
 
 ## What your AI can do with your videos
 
-When your AI is connected to NRS (through its NRS key, your owner key, signing in, or Eve inside NRS), it can work on
-your reels the same way you can on the reel screen:
+When your AI is connected to NRS (through its NRS key, your owner key, signing in, or Eve inside NRS), ask it what you
+want the video to do. NRS makes and checks the reel on its server. Your AI follows its progress and can pass on your
+notes; the internal editing and render tools are not offered directly to outside AIs.
+
+Depending on the workflow, NRS can:
 
 - **Listen to a video** that has no words yet, the same as pressing Listen. It waits for the words, or comes back for
   them a few seconds later. A video already heard is not listened to again unless you explicitly ask it to listen
@@ -34,8 +37,7 @@ your reels the same way you can on the reel screen:
   lights up, a boxed label, an outlined pop, an elegant serif, neon, a small name bar). Your brand kit's font and main
   colour are used when NRS has that font. On the reel screen, pick a title card's look under **Style**.
 - **Choose the thumbnail**: a moment of the reel, or a picture from your library.
-- **Check the reel** before saving it. If something is wrong it is told exactly which part.
-- **Look at a real frame** of the reel, as it will look once made, before making the whole video.
+- **Check the reel** as NRS makes it and report findings that need attention.
 - **Make the finished video** in each shape you need (tall, square, wide).
 - **Watch progress** and read the finished video's details.
 
@@ -49,6 +51,21 @@ your reels the same way you can on the reel screen:
 - It cannot see or change another business's videos.
 - Only an owner or approver of the business can have finished videos made, by hand or through their AI. An AI can make
   up to 15 finished videos an hour for each business.
+
+## Make a reel from cards
+
+When card reels are available for your business, ask your connected AI to make a tall reel from two to ten pictures
+already in that business's library. Give it the short opening line and the order of the pictures. Check the facts and
+branding on each picture first: NRS checking that a file is intact does not verify its claims or its logo.
+
+The business needs a logo and a standard closing clip in its brand kit. NRS makes the opening, shows the pictures in
+order and ends with the closing clip. It attaches a tall cover, renders locally for this card workflow and reports its
+checks with the finished video. The source sound is muted, including sound in the closing clip. NRS adds a built-in music track when available; if it cannot, it says the reel has no music.
+
+The picture and logo checks sample the finished video. A mark that cannot be recognised is reported as unmeasured;
+finding it in sampled frames does not establish whether another differently shaped or obscured logo is present, or
+what appears between samples. Review the video and its cover before deciding whether to make a post. A video, cover
+or review link does not publish or schedule anything.
 
 ## Review saved YouTube settings and a cover
 
