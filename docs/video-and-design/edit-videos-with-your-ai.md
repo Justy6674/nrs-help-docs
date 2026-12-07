@@ -6,7 +6,7 @@ last_verified: "2026-11-17"
 review_status: "reviewed"
 availability: "limited"
 review_owner: "Bec and Justin"
-source_files: ["src/lib/nrs/media-agent/", "src/lib/nrs/media-reel-from-page/", "src/lib/nrs/media-typography.ts", "src/components/nrs/ReelAgentPanel.tsx", "src/components/nrs/ReelListenButton.tsx", "src/components/nrs/ReelFromPage.tsx", "src/components/nrs/ReelEditor.tsx", "src/lib/nrs/harness/draft-tools.ts", "src/lib/nrs/harness/publication-presentation.ts", "src/lib/nrs/harness/publish-tools-live.ts"]
+source_files: ["src/lib/nrs/media-agent/", "src/lib/nrs/video-maker/", "src/lib/nrs/media-reel-from-page/", "src/lib/nrs/media-typography.ts", "src/components/nrs/ReelAgentPanel.tsx", "src/components/nrs/ReelListenButton.tsx", "src/components/nrs/ReelFromPage.tsx", "src/components/nrs/ReelEditor.tsx", "src/components/nrs/ListingsVideoMaker.tsx", "src/lib/nrs/harness/draft-tools.ts", "src/lib/nrs/harness/publication-presentation.ts", "src/lib/nrs/harness/publish-tools-live.ts"]
 feature_ids: ["nrs.video-and-design", "nrs.eve"]
 source_urls: []
 ---
@@ -49,12 +49,12 @@ Depending on the workflow, NRS can:
   usage limits.
 - It cannot change your original videos. Every finished video is a new copy in your library.
 - It cannot see or change another business's videos.
-- Only an owner or approver of the business can have finished videos made, by hand or through their AI. An AI can make
-  up to 15 finished videos an hour for each business.
+- General video exports require an owner or approver. A connected listings video can be requested by a business member
+  or their AI with write access. An AI can make up to 15 finished videos an hour for each business.
 
 ## Make a reel from cards
 
-When card reels are available for your business, ask your connected AI to make a tall reel from two to ten pictures
+When card reels are available for your business, ask your connected AI to make a tall reel from two to 24 pictures
 already in that business's library. Give it the short opening line and the order of the pictures. Check the facts and
 branding on each picture first: NRS checking that a file is intact does not verify its claims or its logo.
 
@@ -66,6 +66,23 @@ The picture and logo checks sample the finished video. A mark that cannot be rec
 finding it in sampled frames does not establish whether another differently shaped or obscured logo is present, or
 what appears between samples. Review the video and its cover before deciding whether to make a post. A video, cover
 or review link does not publish or schedule anything.
+
+## Make a video from current listings
+
+Where your business has a listings connection, open **Media** and choose **Make a listings video**, then pick 10 or 20
+listings. You can also ask your connected AI to make a listings video for that business. NRS keeps one request and
+shows its progress; if it cannot finish, it tells you why.
+
+For Scent Sell, NRS selects current for-sale listings and checks their fragrance cards against Sniffopotamus. A card
+with confirmed missing notes is reported to Sniffopotamus and replaced with the next suitable listing. An unreadable
+source is not treated as a confirmed gap. NRS checks each fragrance line, uses the business's Brand kit and standard
+clip, and creates a tall video, two covers and one caption each for Instagram, Facebook, TikTok and YouTube. If a
+listing changes while NRS is making the draft, the request stops for a fresh check.
+Cards that cannot show all their notes at a readable phone size are skipped for this video.
+
+Open **Review the video and captions** when it is ready. This reel review records your feedback; it does not schedule
+or publish the draft. Check the video, covers and each caption before you decide what to do next. A listings connection
+is needed for this workflow; it is not available for every business automatically.
 
 ## Review saved YouTube settings and a cover
 

@@ -19,6 +19,12 @@ source_urls: ["https://ads.tiktok.com/resources/help/article/creative-best-pract
 A standard clip is a short branded video you put in many reels, such as a two second logo or product shot with a
 sound. You choose yours in **Brand kit**, under **Standard clips**.
 
+For a connected listings video, the Brand kit's card-reel settings also choose how many cards appear between business
+adverts and how long each card stays on screen. NRS uses the chosen standard clip after the opening, between those
+groups and at the end. It does not change the original clip.
+For a clip with a dark background, you can choose **Put a dark standard clip on the brand background**. NRS applies
+that appearance to the card video and keeps the original clip unchanged; check the result before using it.
+
 NRS follows what each network says. The networks do not all agree, so NRS gives each network you are posting to its
 own advice, with the page it comes from. It is advice only: you can put the clip anywhere, and NRS never stops you.
 
